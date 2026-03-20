@@ -4,16 +4,17 @@
 
 :root {
   --white: #ffffff;
-  --bg: #fdf8f8;
-  --pink: #f2b8c6;
-  --pink-dark: #e8849e;
-  --pink-light: #fde8ef;
-  --text: #2c2c2c;
-  --muted: #9a9a9a;
-  --border: #f0e0e5;
-  --orange: #f4845f;
-  --blue: #6fb3d2;
-  --green: #8ec9a2;
+  --bg: #faf8ff;
+  --purple: #7c5cbf;
+  --purple-dark: #4a2d8c;
+  --purple-light: #e8dfff;
+  --purple-mid: #c4aff0;
+  --text: #1a1a1a;
+  --muted: #7a6e8a;
+  --border: #e0d6f5;
+  --blob1: #b39ddb;
+  --blob2: #9575cd;
+  --blob3: #ce93d8;
 }
 
 html { scroll-behavior: smooth; }
@@ -51,8 +52,8 @@ body {
 .btn-nav {
   display: inline-block;
   padding: 0.5rem 1.25rem;
-  background: var(--pink);
-  color: var(--text);
+  background: var(--purple);
+  color: #fff;
   text-decoration: none;
   font-size: 0.8rem;
   font-weight: 500;
@@ -60,7 +61,7 @@ body {
   transition: background 0.25s ease;
 }
 
-.btn-nav:hover { background: var(--pink-dark); color: white; }
+.btn-nav:hover { background: var(--purple-dark); }
 
 /* HERO */
 .hero {
@@ -85,19 +86,19 @@ body {
 .blob {
   position: absolute;
   border-radius: 50%;
-  filter: blur(60px);
-  opacity: 0.25;
+  filter: blur(70px);
+  opacity: 0.22;
 }
 
-.blob-1 { width:400px; height:400px; background: var(--pink); top:-100px; right:-80px; }
-.blob-2 { width:250px; height:250px; background: var(--orange); bottom:50px; left:-50px; }
-.blob-3 { width:200px; height:200px; background: var(--blue); top:200px; left:30%; }
+.blob-1 { width:420px; height:420px; background: var(--blob1); top:-120px; right:-80px; }
+.blob-2 { width:260px; height:260px; background: var(--blob3); bottom:60px; left:-60px; }
+.blob-3 { width:220px; height:220px; background: var(--blob2); top:200px; left:32%; }
 
 .hero-tag {
   font-size: 0.75rem;
   letter-spacing: 0.25em;
   text-transform: uppercase;
-  color: var(--pink-dark);
+  color: var(--purple);
   margin-bottom: 1rem;
   font-weight: 500;
 }
@@ -113,7 +114,7 @@ body {
 
 .hero-title em {
   font-style: italic;
-  color: var(--pink-dark);
+  color: var(--purple);
 }
 
 .hero-desc {
@@ -134,8 +135,8 @@ body {
 .btn-primary {
   display: inline-block;
   padding: 0.8rem 2rem;
-  background: var(--pink);
-  color: var(--text);
+  background: var(--purple);
+  color: #fff;
   text-decoration: none;
   font-size: 0.9rem;
   font-weight: 500;
@@ -143,7 +144,7 @@ body {
   transition: all 0.25s ease;
 }
 
-.btn-primary:hover { background: var(--pink-dark); color: white; transform: translateY(-2px); }
+.btn-primary:hover { background: var(--purple-dark); transform: translateY(-2px); }
 
 .btn-ghost {
   display: inline-block;
@@ -156,7 +157,7 @@ body {
   transition: all 0.25s ease;
 }
 
-.btn-ghost:hover { border-color: var(--pink); color: var(--pink-dark); }
+.btn-ghost:hover { border-color: var(--purple); color: var(--purple); }
 
 /* CHAIR */
 .hero-img {
@@ -168,7 +169,7 @@ body {
 .chair-wrap {
   width: 320px;
   height: 320px;
-  background: var(--pink-light);
+  background: var(--purple-light);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -196,7 +197,7 @@ body {
   font-size: 0.72rem;
   letter-spacing: 0.25em;
   text-transform: uppercase;
-  color: var(--pink-dark);
+  color: var(--purple);
   font-weight: 500;
   margin-bottom: 0.75rem;
 }
@@ -213,7 +214,7 @@ h2 {
 }
 
 h2.center { text-align: center; }
-h2 em { font-style: italic; color: var(--pink-dark); }
+h2 em { font-style: italic; color: var(--purple); }
 
 /* ABOUT */
 .about {
@@ -251,7 +252,7 @@ h2 em { font-style: italic; color: var(--pink-dark); }
 
 .stat-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 32px rgba(242,184,198,0.25);
+  box-shadow: 0 12px 32px rgba(124,92,191,0.15);
 }
 
 .stat-icon { font-size: 1.5rem; display: block; margin-bottom: 0.5rem; }
@@ -290,13 +291,13 @@ h2 em { font-style: italic; color: var(--pink-dark); }
 
 .servicio-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 16px 40px rgba(242,184,198,0.2);
-  border-color: var(--pink);
+  box-shadow: 0 16px 40px rgba(124,92,191,0.15);
+  border-color: var(--purple);
 }
 
 .servicio-card.featured {
-  background: var(--pink-light);
-  border-color: var(--pink);
+  background: var(--purple-light);
+  border-color: var(--purple-mid);
 }
 
 .servicio-icon { font-size: 2rem; margin-bottom: 1rem; display: block; }
